@@ -39,7 +39,7 @@ const Shop = ({addToCart}) => {
             <div className="shopping-items">
                 {items.map(item => (
                     <div className="item-container">
-                        <img src={item.image} className="item-image"></img>
+                        <img src={item.image} alt="Item" className="item-image"></img>
                         <div>
                             <p className="item-title">{item.title}</p>
                             <p className="item-price">${item.price}</p>
